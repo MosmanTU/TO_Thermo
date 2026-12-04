@@ -49,6 +49,17 @@ Als model gaan we uit van een deel van het volume van een fietsband die onder ee
 
 ```{solution} ex-recap-1
 ### YOUR CODE HERE ###
+$PV = N k_B  T$       
+
+$V_{molecuul} = k_B * T / P$
+
+$L = V_{molecuul}^{1/3}$
+
+k_B = 1.38e-23  
+T = 293          
+P = 10e5  
+
+$L \approx 1.6e-6$ meter
 ```
 
 De simulatie die we gaan maken bevat maar twee dimensies. We kunnen het oppervlak per deeltje in deze simulatie daarom kiezen als het zojuist berekende $V_\text{molecuul}^{2/3}$.
@@ -69,6 +80,13 @@ Ook deze heb je hierna nodig.
 
 ```{solution} ex-recap-2
 ### YOUR CODE HERE ###
+$v = \sqrt{2 \cdot \frac{k_B * T}{m}}$
+
+k_B = 1.38e-23  
+T = 293  
+m = 28 * 1.66e-27 #(N2)
+
+$v \approx 4e2 m/s$
 ```
 
 ```{exercise} Radius
